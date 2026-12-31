@@ -13,6 +13,15 @@ A Model Context Protocol (MCP) server that gives Claude comprehensive, enterpris
 
 ---
 
+## Try it on Glama
+
+[![nubiia-dev/mcp-hubspot MCP server](https://glama.ai/mcp/servers/nubiia-dev/mcp-hubspot/badges/score.svg)](https://glama.ai/mcp/servers/nubiia-dev/mcp-hubspot)
+
+This server is listed on [Glama](https://glama.ai/mcp/servers/nubiia-dev/mcp-hubspot). From the listing you can:
+
+- browse its tools and check its quality score
+- test it online with [MCP Inspector](https://glama.ai/mcp/inspector) before installing it
+
 ## Features
 
 - **56 Tools Across 10 Toolsets** (+ 16 with developer key = 72 total) — complete coverage of the HubSpot CRM API surface
